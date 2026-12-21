@@ -1,0 +1,14 @@
+{
+  "name": "developer-productivity-toolkit-marketplace",
+  "description": "A collection of reusable Claude Code Skills and Subagents for requirement analysis, test case generation, technical documentation, code review and quality assurance.",
+  "owner": {
+    "name": "NAVITHA"
+  },
+  "plugins": [
+    {
+      "name": "developer-productivity-toolkit",
+      "source": ".",
+      "description": "Reusable Skills and Subagents for developer productivity."
+    }
+  ]
+}
