@@ -1,0 +1,9 @@
+{
+  "name": "developer-productivity-toolkit",
+  "version": "0.1.0",
+  "description": "A collection of reusable Claude Code Skills and Subagents.",
+  "author": {
+    "name": "NAVITHA"
+  },
+  "icon": "./.claude-plugin/icon.png"
+}

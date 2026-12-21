@@ -1,0 +1,19 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Personal Claude Code settings (not meant to be shared)
+.claude/settings.local.json
+
+# Secrets and environment files
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
